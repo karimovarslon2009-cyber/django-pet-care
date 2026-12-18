@@ -1,0 +1,21 @@
+/* Uy hayvonlari parvarishi: o‘yinchoq do‘koni: yalpiz-kulrang fon, dengiz yashili va quyosh sarig‘i, yumaloq Baloo 2 shrifti, it yoki mushukka qarab o‘zgaradigan bosh sahifa. */
+.groups{display:flex;flex-wrap:wrap;gap:28px 20px;align-items:flex-start}.groups .group{flex:1 1 240px}.groups .group:has(.item+.item){flex-basis:500px}.groups .group+.group{margin-top:0}.groups .items{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+:root{--bg:#f1f6f5;--surface:#fff;--ink:#173632;--muted:#4f6a66;--line:#d3e3e0;--sun:#ffcf56;--radius:22px;--btn-radius:999px;--display:"Baloo 2",system-ui,sans-serif;--body:"Baloo 2",system-ui,sans-serif}
+body{font-size:1.06rem}h1,h2{font-weight:800;line-height:1.02}h1{font-size:clamp(2.3rem,4.8vw,4rem)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,60px);align-items:center;padding-block:clamp(36px,6vw,80px)}
+.hero-copy{display:grid;gap:18px;justify-items:start}
+.toggle{display:inline-flex;background:#fff;border-radius:999px;padding:5px;box-shadow:inset 0 0 0 2px var(--line)}
+.toggle button{border:0;background:none;border-radius:999px;padding:6px 22px;min-height:42px;font:700 1.05rem var(--body);cursor:pointer;color:var(--muted)}.toggle button[aria-pressed=true]{background:var(--accent);color:#fff}
+.tips{display:grid;gap:12px;justify-items:start}
+.pet svg{width:100%;max-width:380px;display:block;margin-inline:auto}
+.sun{fill:var(--sun)}.line{fill:none;stroke:#173632;stroke-width:4;stroke-linecap:round}.eye,.nose{fill:#173632}.tongue{fill:none;stroke:#ff7a90;stroke-width:9;stroke-linecap:round}
+.dog .fur{fill:#c98a4b}.dog .ear{fill:#8a5a2b}.cat .fur{fill:#6f7c87}
+.hero[data-pet=dog] .cat,.hero[data-pet=cat] .dog{display:none}
+.pet g{animation:pop .35s ease-out}@keyframes pop{from{transform:translateY(8px);opacity:.4}}
+.items{gap:14px}.group-title{font-size:1.5rem}
+.item{background:var(--surface);border-radius:var(--radius);padding:20px;display:grid;gap:4px;align-content:start;border:2px solid var(--line)}
+.item-name{font-weight:800;font-size:1.25rem}.item-price{font-weight:800;font-size:1.2rem;color:var(--accent);filter:brightness(.8)}.item-meta{color:var(--muted)}.item-link{font-weight:700;color:var(--ink)}
+.visit{background:var(--sun)}.visit a:not(.btn){color:var(--ink)}.foot{background:var(--ink)}
+.form{background:#fff;border-radius:26px;padding:clamp(20px,3vw,34px)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.pet svg{max-width:260px}}
+@media(prefers-reduced-motion:reduce){.pet g{animation:none}}

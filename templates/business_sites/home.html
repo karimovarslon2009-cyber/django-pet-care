@@ -1,0 +1,40 @@
+{% extends "business_sites/base.html" %}
+{% load static %}
+{% block title %}{{ site.title }}: {{ site.hero }}{% endblock %}
+{% block content %}
+<section class="hero wrap" data-picker data-pet="dog">
+  <div class="hero-copy">
+    <div class="toggle" role="group" aria-label="Hayvon turi"><button type="button" data-pick="dog" aria-pressed="true">It</button><button type="button" data-pick="cat">Mushuk</button></div>
+    <h1>{{ site.hero }}</h1>
+    <p class="lead">{{ site.description }}</p>
+    <div data-panel="dog" class="tips"><p><b>Itlar uchun:</b> har 6–8 haftada kompleks gruming, har oy tirnoq olish.</p><a class="btn" href="{% url 'contact' %}?pet_type=It&amp;service_type=Yuvish">Itni yozdirish</a></div>
+    <div data-panel="cat" class="tips" hidden><p><b>Mushuklar uchun:</b> uzun junlilarga 2–3 oyda qirqish, tirnoqni oyiga bir marta.</p><a class="btn" href="{% url 'contact' %}?pet_type=Mushuk&amp;service_type=Jun+parvarishi">Mushukni yozdirish</a></div>
+  </div>
+  <div class="pet" aria-hidden="true">
+    <svg viewBox="0 0 300 300">
+      <circle cx="150" cy="160" r="130" class="sun"/>
+      <g class="dog">
+        <ellipse cx="150" cy="230" rx="80" ry="50" class="fur"/>
+        <circle cx="150" cy="140" r="62" class="fur"/>
+        <ellipse cx="96" cy="130" rx="20" ry="44" class="ear" transform="rotate(18 96 130)"/><ellipse cx="204" cy="130" rx="20" ry="44" class="ear" transform="rotate(-18 204 130)"/>
+        <circle cx="128" cy="134" r="7" class="eye"/><circle cx="172" cy="134" r="7" class="eye"/>
+        <ellipse cx="150" cy="162" rx="14" ry="10" class="eye"/><path d="M150 172q0 14 -14 16M150 172q0 14 14 16" class="line"/>
+        <path d="M150 188q0 20 10 24" class="tongue"/>
+      </g>
+      <g class="cat">
+        <ellipse cx="150" cy="232" rx="74" ry="48" class="fur"/>
+        <circle cx="150" cy="146" r="58" class="fur"/>
+        <path d="M100 118l-6-58 46 34zM200 118l6-58-46 34z" class="fur"/>
+        <ellipse cx="128" cy="142" rx="7" ry="11" class="eye"/><ellipse cx="172" cy="142" rx="7" ry="11" class="eye"/>
+        <path d="M144 164l6 6 6-6z" class="nose"/><path d="M150 170q-6 10 -16 8M150 170q6 10 16 8M96 164h-34M98 174l-32 8M204 164h34M202 174l32 8" class="line"/>
+      </g>
+    </svg>
+  </div>
+</section>
+<section class="wrap block">
+  <div class="block-head"><h2>Xizmatlar</h2><p>Narx o‘lchamga bog‘liq.</p></div>
+  <div class="groups">{% include "business_sites/_items.html" %}</div>
+</section>
+{% include "business_sites/_faq.html" %}
+{% include "business_sites/_visit.html" %}
+{% endblock %}
