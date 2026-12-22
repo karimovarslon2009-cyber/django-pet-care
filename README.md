@@ -1,5 +1,7 @@
 # Uy hayvonlari parvarishi
 
+[![Testlar](https://github.com/karimovarslon2009-cyber/django-pet-care/actions/workflows/tests.yml/badge.svg)](https://github.com/karimovarslon2009-cyber/django-pet-care/actions/workflows/tests.yml)
+
 *It va mushuklar uchun gruming va mehmonxona*
 
 Tayyor Django sayti: bosh sahifa, katalog, murojaat formasi va to‘liq admin panel. Barcha matn, narx, rasm va savol-javoblarni kod yozmasdan admin paneldan o‘zgartirish mumkin.
